@@ -1,0 +1,11 @@
+﻿@model List<lesson1.Models.Shop>
+
+<h1>Shop Items</h1>
+<ul>
+	@foreach (var item in Model)
+	{
+		<li>
+			<h2><a href="/Shop/Details/@item.Id">@item.Name</a></h2>
+		</li>
+	}
+</ul>

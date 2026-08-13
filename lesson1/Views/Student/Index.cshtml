@@ -1,0 +1,9 @@
+﻿@model List<lesson1.Models.Student>
+
+<h1>Students</h1>
+<ul>
+    @foreach (var student in Model)
+    {
+        <li><a href="/Student/Details/@student.Id">@student.Name</a></li>
+    }
+</ul>
