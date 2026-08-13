@@ -1,6 +1,7 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using lesson1.Models;
+using Microsoft.AspNetCore.Mvc;
 
-namespace lesson1.Models
+namespace lesson1.Controllers
 {
     public class ShopController : Controller
     {
